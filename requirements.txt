@@ -1,0 +1,11 @@
+# TorchText 0.18 was built for PyTorch 2.3; 2.4+ has ABI-incompatible libc10.
+# Use this exact pair to avoid: Symbol not found ... libtorchtext.so / libc10.dylib
+torch>=2.3.0,<2.4.0
+torchtext==0.18.0
+torchdata>=0.7.0,<0.9.0
+portalocker>=2.0.0
+torchvision
+torchaudio
+numpy
+tqdm
+matplotlib
